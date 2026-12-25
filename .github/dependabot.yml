@@ -24,3 +24,5 @@ updates:
       - "type:ci"
     commit-message:
       prefix: "chore(ci)"
+    ignore:
+      - dependency-name: "dtolnay/rust-toolchain"
